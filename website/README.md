@@ -37,8 +37,8 @@ The root package does not declare a unified version or release date, so the OPP
 record omits them. The active TypeScript package manifests declare 2.2.0; other
 language integrations are outside root npm workspace validation. License coverage
 is declared as software Apache-2.0 based on the repository README, package
-manifests, and LICENSE. The OPP specification has separate terms. Deployment is
-planned until independently verified.
+manifests, and LICENSE. The OPP specification has separate terms. The destination was independently verified on 5 December 2026;
+its deployment status is published.
 
 Validate the project record using the current OPP checkout:
 
