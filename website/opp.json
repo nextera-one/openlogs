@@ -1,0 +1,22 @@
+{
+  "opp_version": "0.3",
+  "type": "opp/project",
+  "id": "urn:opp:project:nextera-one:openlogs",
+  "owner": "https://github.com/nextera-one",
+  "state": "active",
+  "updated_at": "2026-12-05T17:22:20Z",
+  "payload": {
+    "title": "OpenLogs",
+    "summary": "A format and SDKs for hash-chained execution records, Ed25519 signatures, and policy-based verification.",
+    "links": {
+      "home": "https://openlogs.openat.nextera.one/",
+      "spec": "https://openlogs.openat.nextera.one/spec/",
+      "history": "https://openlogs.openat.nextera.one/history/",
+      "license": "https://openlogs.openat.nextera.one/license/",
+      "source": "https://github.com/nextera-one/openlogs"
+    },
+    "license": "Apache-2.0",
+    "license_scope": "software",
+    "deployment_status": "planned"
+  }
+}

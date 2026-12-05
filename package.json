@@ -15,6 +15,9 @@
     "build:cli": "npm run build -w openlogs-cli",
     "test:sdk": "npm run test -w openlogs-sdk",
     "test:cli": "npm run test -w openlogs-cli",
-    "test:integration": "npm run test -w openlogs-test"
-  }
+    "test:integration": "npm run test -w openlogs-test",
+    "site:build": "node website/build.mjs",
+    "site:test": "node --test website/tests/*.test.mjs"
+  },
+  "homepage": "https://openlogs.openat.nextera.one/"
 }

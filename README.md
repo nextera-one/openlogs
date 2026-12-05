@@ -1,6 +1,8 @@
 # OpenLogs
 
-**Provable execution evidence** — tamper-evident, cryptographically signed log chains anchored to [TPS Reality Strings](https://github.com/nicholasgasior/tps-standard).
+Project website: **https://openlogs.openat.nextera.one/** · [OPP project record](https://openlogs.openat.nextera.one/opp.json).
+
+**Provable execution evidence** — tamper-evident, cryptographically signed log chains anchored to [TPS Reality Strings](https://tps.openat.nextera.one/).
 
 ```
 openlogs/
@@ -161,6 +163,17 @@ openlogs verify --policy verify-policy.json
 Policy files can provide `trustedKeys`, `allowedCalendars`, and `eventPolicies`
 for semantic enforcement such as actor binding, event-specific location/index
 requirements, and key activation or revocation windows.
+
+## Project website
+
+```bash
+npm run site:test  # Validate static website build and content
+npm run site:build # Build build/website for static hosting
+```
+
+The website is generated from repository documentation and includes an OPP 0.3
+project record. Package-specific versions are displayed separately from the
+unversioned umbrella project. See [website build instructions](https://github.com/nextera-one/openlogs/blob/main/website/README.md).
 
 ## License
 
