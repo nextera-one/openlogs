@@ -1,5 +1,11 @@
 # OpenLogs
 
+## Current maintenance scope
+
+Maintain signed and hash-chained execution records, existing SDK contracts and the integrations used by IDEL and SoftID.
+
+Keep examples and verification behavior focused on supplied records and application-owned trust policies. Broad authority or compliance-platform expansion is outside the current roadmap.
+
 Project website: **https://openlogs.openat.nextera.one/** · [OPP project record](https://openlogs.openat.nextera.one/opp.json).
 
 **Provable execution evidence** — tamper-evident, cryptographically signed log chains anchored to [TPS Reality Strings](https://tps.openat.nextera.one/).
