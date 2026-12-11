@@ -1,12 +1,13 @@
 {
   "name": "@nextera.one/openlogs-nestjs",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": "NestJS integration for OpenLogs v2",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
     "dist",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsc",
@@ -26,8 +27,8 @@
     "@nestjs/core": "^10.0.0 || ^11.0.0"
   },
   "dependencies": {
-    "@nextera.one/openlogs-sdk": "^2.2.0",
-    "@nextera.one/tps-standard": "^0.7.0"
+    "@nextera.one/openlogs-sdk": "^2.2.1",
+    "@nextera.one/tps-standard": "^0.7.1"
   },
   "devDependencies": {
     "@nestjs/common": "^11.1.18",
@@ -38,5 +39,17 @@
     "rxjs": "^7.8.2",
     "typescript": "^6.0.2",
     "vitest": "^4.1.2"
+  },
+  "homepage": "https://openlogs.openat.nextera.one/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nextera-one/openlogs.git",
+    "directory": "openlogs-nestjs"
+  },
+  "bugs": {
+    "url": "https://github.com/nextera-one/openlogs/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

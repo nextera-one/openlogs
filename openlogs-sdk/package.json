@@ -1,6 +1,6 @@
 {
   "name": "@nextera.one/openlogs-sdk",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": "TypeScript/JavaScript SDK for OpenLogs v2 (Reality Containers)",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
@@ -29,7 +29,8 @@
   },
   "files": [
     "dist",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsup",
@@ -55,9 +56,21 @@
     "vitest": "^4.1.2"
   },
   "dependencies": {
-    "@nextera.one/tps-standard": "^0.7.0",
+    "@nextera.one/tps-standard": "^0.7.1",
     "@noble/ed25519": "^3.0.1",
     "@noble/hashes": "^2.0.1",
     "ulid": "^3.0.2"
+  },
+  "homepage": "https://openlogs.openat.nextera.one/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nextera-one/openlogs.git",
+    "directory": "openlogs-sdk"
+  },
+  "bugs": {
+    "url": "https://github.com/nextera-one/openlogs/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

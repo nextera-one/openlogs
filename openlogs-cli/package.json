@@ -1,13 +1,14 @@
 {
   "name": "@nextera.one/openlogs-cli",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": "OpenLogs CLI v2 (Reality Containers)",
   "bin": {
     "openlogs": "dist/index.js"
   },
   "files": [
     "dist",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsc",
@@ -15,8 +16,8 @@
     "test": "npm run build && node --test"
   },
   "dependencies": {
-    "@nextera.one/openlogs-sdk": "^2.2.0",
-    "@nextera.one/tps-standard": "^0.7.0",
+    "@nextera.one/openlogs-sdk": "^2.2.1",
+    "@nextera.one/tps-standard": "^0.7.1",
     "chalk": "^5.6.2",
     "commander": "^14.0.3"
   },
@@ -25,5 +26,17 @@
   "devDependencies": {
     "@types/node": "^25.5.2",
     "typescript": "^6.0.2"
+  },
+  "homepage": "https://openlogs.openat.nextera.one/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nextera-one/openlogs.git",
+    "directory": "openlogs-cli"
+  },
+  "bugs": {
+    "url": "https://github.com/nextera-one/openlogs/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
