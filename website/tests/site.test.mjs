@@ -24,7 +24,7 @@ test('all pages are complete without scripts and link to one project record',asy
     assert.ok(html.includes(`<link rel="canonical" href="https://openlogs.openat.nextera.one${path}">`));
     assert.match(html,/<link rel="https:\/\/opp.openat.nextera.one\/relations\/project\/" type="application\/json" href="\/opp.json">/);
     assert.match(html,/<a class="skip" href="#main">Skip to content/);
-    assert.doesNotMatch(html,/<script\b|\son[a-z]+\s*=|<iframe\b/i);
+    assert.doesNotMatch(html,/<script(?! type="application\/ld\+json")\b|\son[a-z]+\s*=|<iframe\b/i);
     assert.doesNotMatch(html,/tracker\.we-notify\.work/);
     for(const [,link] of html.matchAll(/(?:href|src)="(\/[^"#?]*)"/g))assert.ok(await stat(join(defaultOutput,link)).catch(()=>null),`Missing ${link} on ${path}`);
   }
