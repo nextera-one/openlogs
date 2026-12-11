@@ -11,7 +11,7 @@ python3 -m http.server 8080 --directory build/website
 The website commands require Node.js 22 or newer and no dependency installation.
 They leave SDK code, package exports, and application behavior unchanged. The
 build renders repository Markdown to complete HTML using a vendored Marked copy
-with its MIT notice. Core content works without JavaScript; no runtime scripts,
+with its MIT notice. Core content works without JavaScript; no application runtime scripts,
 analytics, registration, or third-party browser requests are included.
 
 | Route | Content |
@@ -48,3 +48,7 @@ node ../opp/scripts/validate-project.mjs --require-version 0.3 website/opp.json
 
 Website CI checks the static content. It does not run sibling ecosystem tests or
 publish packages. Domain retirement remains a separate migration step.
+
+## Appearance controls
+
+All current pages use the shared self-hosted Openat controller: light by default, explicit dark mode, and a local reading preference. The appearance choice stays on this origin; no tracking or external request is added. Core documentation remains readable without JavaScript. Mutable stylesheet/controller links carry content hashes.

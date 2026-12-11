@@ -20,11 +20,11 @@ test('OPP record uses umbrella identity without an inferred release',async()=>{
 test('all pages are complete without scripts and link to one project record',async()=>{
   for(const path of pagePaths){
     const html=await readFile(join(defaultOutput,path,'index.html'),'utf8');
-    assert.match(html,/<html lang="en">/);assert.match(html,/<meta name="viewport"/);assert.match(html,/<h1[ >]/);
+    assert.match(html,/<html lang="en"[^>]*>/);assert.match(html,/<meta name="viewport"/);assert.match(html,/<h1[ >]/);
     assert.ok(html.includes(`<link rel="canonical" href="https://openlogs.openat.nextera.one${path}">`));
     assert.match(html,/<link rel="https:\/\/opp.openat.nextera.one\/relations\/project\/" type="application\/json" href="\/opp.json">/);
     assert.match(html,/<a class="skip" href="#main">Skip to content/);
-    assert.doesNotMatch(html,/<script(?! type="application\/ld\+json")\b|\son[a-z]+\s*=|<iframe\b/i);
+    assert.doesNotMatch(withoutAppearance(html),/<script(?! type="application\/ld\+json")\b|\son[a-z]+\s*=|<iframe\b/i);
     assert.doesNotMatch(html,/tracker\.we-notify\.work/);
     for(const [,link] of html.matchAll(/(?:href|src)="(\/[^"#?]*)"/g))assert.ok(await stat(join(defaultOutput,link)).catch(()=>null),`Missing ${link} on ${path}`);
   }
@@ -57,3 +57,11 @@ test('license bytes are preserved and unsafe output targets rejected',async()=>{
   assert.equal(await readFile(join(defaultOutput,'LICENSE'),'utf8'),await readFile(join(root,'LICENSE'),'utf8'));
   await assert.rejects(build(join(root,'openlogs-sdk/dist')),/Website output must be build\/website/);
 });
+
+function withoutAppearance(html){
+ assert.match(html,/data-theme="light"/);assert.match(html,/data-reading="false"/);
+ assert.equal((html.match(/data-openat-theme(?=\s|>)/g)||[]).length,1);
+ assert.equal((html.match(/data-openat-reading(?=\s|>)/g)||[]).length,1);
+ assert.equal((html.match(/data-openat-js-notice/g)||[]).length,1);
+ return html.replace(/<script data-openat-reading-script src="\/(?:adapters\/)?openat-reading\.js\?v=[a-f0-9]{12}"><\/script>/g,'');
+}
